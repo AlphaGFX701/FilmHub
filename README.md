@@ -10,7 +10,17 @@
   <a href="https://filmhaaf.vercel.app/#lab">เข้า FilmLab</a>
 </p>
 
-## เปิดโน้ตบุ๊ก แล้วลองไปด้วยกัน
+## Filmเบาเครื่อง · รุ่นทดลอง 2.0.0-beta.4
+
+[ลองแตะไอคอนบนหน้าเว็บ](https://filmhaaf.vercel.app/#filmbao) เพื่อดูว่ารูปมาจากตัวติดตั้ง แพ็กเกจ หรือแอปคู่กัน เปิดได้ทั้งคอมและมือถือ ส่วนตัวโปรแกรมใช้กับ Windows x64
+
+[![ดูคลิปสั้น 32 วินาที](https://raw.githubusercontent.com/AlphaGFX701/FilmBao/main/media/FilmBao-Icons.png)](https://github.com/AlphaGFX701/FilmBao/releases/download/v2.0.0-beta.4/FilmBao-2.0.0-beta.4-Icons-TH.mp4)
+
+[ดูคลิปตัวอย่าง 32 วินาที](https://github.com/AlphaGFX701/FilmBao/releases/download/v2.0.0-beta.4/FilmBao-2.0.0-beta.4-Icons-TH.mp4) · [ดูไฟล์รุ่นทดลอง](https://github.com/AlphaGFX701/FilmBao/releases/tag/v2.0.0-beta.4) · [เลือกใช้รุ่นเสถียร 1.2.0](https://github.com/AlphaGFX701/FilmBao/releases/tag/v1.2.0)
+
+รุ่นทดลองยังไม่ได้ลงลายเซ็นดิจิทัล ตรวจ SHA-256 ก่อนเปิดและลองข้อมูลจำลองด้วย Sandbox.exe
+
+## วิธีใช้งานสตูดิโอ · คลิปจากรุ่น 4.0.4
 
 เลือกคลิปได้จาก[มุมวิดีโอบนเว็บ](https://filmhaaf.vercel.app/#watch) ทั้งสองคลิปมีคำบรรยายไทยและเสียงพากย์ Knox จาก Google AI Studio · Gemini TTS
 
@@ -24,24 +34,24 @@
 | [▶ จอกว้าง · 1:03](https://filmhaaf.vercel.app/watch/FilmHaaf-Desktop.mp4) | เลือกไฟล์ตามเบราว์เซอร์ เปิด Hunter Mode ดูคิวดาวน์โหลดและประวัติรุ่น | [MP4 แนวนอน](https://github.com/AlphaGFX701/FilmHub/raw/refs/heads/main/FilmHaaf-Desktop.mp4) |
 | [▶ มือถือ · 0:33](https://filmhaaf.vercel.app/watch/FilmHaaf-Mobile.mp4) | แตะขยายภาพ เปิด Quick Start แล้วกรองแอป Windows บนจอสัมผัสจำลอง | [MP4 แนวตั้ง](https://github.com/AlphaGFX701/FilmHub/raw/refs/heads/main/FilmHaaf-Mobile.mp4) |
 
-## เบื้องหลังสองแอปใน Filmฮ๊าฟ 4.0.5
+## เบื้องหลังสองแอปใน Filmฮ๊าฟ 4.0.6
 
-ใน [How I Work](https://filmhaaf.vercel.app/#how) ลองเลือก **Prototype** แล้วเปิดภาพเต็มของหน้ารับเกมใน **Filmแจก 1.2.5** จากนั้นสลับไป **Filmเบาเครื่อง 1.2.0** เพื่อดู Hunter Mode ในขั้นเดียวกัน มีทั้งหมดหกขั้นให้เลือก ตั้งแต่ปัญหาแรกที่เจอจนถึงไฟล์ที่ปล่อยให้ดาวน์โหลด
+ใน [How I Work](https://filmhaaf.vercel.app/#how) ลองเลือก **Prototype** แล้วเปิดภาพเต็มของหน้ารับเกมใน **Filmแจก 1.2.5** จากนั้นสลับไป **Filmเบาเครื่อง 2.0.0-beta.4** เพื่อดูตัวอย่างที่มาของไอคอน ในขั้นเดียวกัน มีทั้งหมดหกขั้นให้เลือก ตั้งแต่ปัญหาแรกที่เจอจนถึงไฟล์ที่ปล่อยให้ดาวน์โหลด
 
 ที่ [FilmLab](https://filmhaaf.vercel.app/#lab) ลองลากฝาจอไปถึง **112°** แล้วกดปุ่ม **90°** เพื่อคืนมุมตั้งตรง
 
 ## เลือกแอปที่อยากลอง
 
-| แอป | แพลตฟอร์ม | สถานะ | ดูหน้าจอจริง |
+| แอป | แพลตฟอร์ม | สถานะ | ดูตัวอย่าง |
 | --- | --- | --- | --- |
-| [Filmเบาเครื่อง](https://filmhaaf.vercel.app/#project/filmbao) | Windows x64 | [ดาวน์โหลด 1.2.0 · ZIP หรือ EXE](https://github.com/AlphaGFX701/FilmBao/releases/tag/v1.2.0) | [ภาพรวม](https://filmhaaf.vercel.app/#preview/filmbao) |
+| [Filmเบาเครื่อง](https://filmhaaf.vercel.app/#project/filmbao) | Windows x64 | [ทดลอง β4](https://github.com/AlphaGFX701/FilmBao/releases/tag/v2.0.0-beta.4) · [เสถียร 1.2.0](https://github.com/AlphaGFX701/FilmBao/releases/tag/v1.2.0) | [ภาพรวม](https://filmhaaf.vercel.app/#preview/filmbao) |
 | [Filmแจก](https://filmhaaf.vercel.app/#project/filmjaek) | Chrome, Edge, Brave | [ดาวน์โหลด 1.2.5 · Chromium](https://github.com/AlphaGFX701/FilmJaek/releases/tag/v1.2.5) | [เกมที่กำลังแจก](https://filmhaaf.vercel.app/#preview/filmjaek) |
 | [Filmโหลด](https://filmhaaf.vercel.app/#project/filmload) | Windows x64 | เดโม 0.2.4 · กำลังพัฒนา | [คิวดาวน์โหลด](https://filmhaaf.vercel.app/#preview/filmload) |
 | [EduQuest](https://filmhaaf.vercel.app/#project/eduquest) | เว็บ | กำลังพัฒนา | [ฉากต่อสู้](https://filmhaaf.vercel.app/#preview/eduquest) |
 
 **ใช้ Firefox อยู่หรือเปล่า?** เลือก [Filmแจก 1.2.4 สำหรับ Firefox](https://github.com/AlphaGFX701/FilmJaek/releases/tag/v1.2.4) เพื่อติดตั้งแบบชั่วคราว เปิด Quick Start ใต้จอ Filmแจก เพื่อดูชื่อไฟล์และขั้นตอนของแต่ละเบราว์เซอร์
 
-ตัวอย่าง Filmเบาเครื่อง และ Filmแจก ใช้ข้อมูลทดสอบ ส่วนความเร็วในภาพ Filmโหลด เป็นผลจากการดาวน์โหลดครั้งนั้น
+ตัวอย่าง Filmเบาเครื่อง ใช้เฉพาะไอคอนและป้ายที่มา ภาพ Filmแจก ใช้ข้อมูลทดสอบ ส่วนความเร็วในภาพ Filmโหลด เป็นผลจากการดาวน์โหลดครั้งนั้น
 
 [ดูสถานะและประวัติรุ่น](https://filmhaaf.vercel.app/#updates)
 
