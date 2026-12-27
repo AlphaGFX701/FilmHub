@@ -1,16 +1,30 @@
-[![Filmฮ๊าฟ • โต๊ะทำงานของ Film ในวันที่หิมะตก](https://filmhaaf.vercel.app/art/studio-cover.webp)](https://filmhaaf.vercel.app/)
+<p align="center">
+  <a href="https://filmhaaf.vercel.app/"><img alt="Filmฮ๊าฟ · วิวภูเขาจากโต๊ะทำงานของ Film" src="https://filmhaaf.vercel.app/art/studio-cover.webp" width="100%"></a>
+</p>
+<h1 align="center">Filmฮ๊าฟ</h1>
+<p align="center">โต๊ะทำงานของผมมีทั้งเกมที่กำลังสร้าง และเครื่องมือที่อยากใช้เองทุกวัน</p>
+<p align="center">
+  <a href="https://filmhaaf.vercel.app/"><strong>เปิดสตูดิโอ ↗</strong></a>　·　
+  <a href="https://filmhaaf.vercel.app/#watch">ชมคลิปพากย์ไทย</a>　·　
+  <a href="https://filmhaaf.vercel.app/#projects">เลือกโปรเจกต์</a>　·　
+  <a href="https://filmhaaf.vercel.app/#lab">เข้า FilmLab</a>
+</p>
 
-# Filmฮ๊าฟ
+## เปิดโน้ตบุ๊ก แล้วลองไปด้วยกัน
 
-ผมคือ Film ครับ บนโต๊ะนี้มีทั้งเครื่องมือที่ผมอยากใช้เองและเกมที่ผมกำลังทำ ลองเลื่อนลงเพื่อเปิดโน้ตบุ๊ก หรือกดที่แฟ้มเพื่อดูผลงานทั้งหมดได้เลย
+เลือกคลิปได้จาก[มุมวิดีโอบนเว็บ](https://filmhaaf.vercel.app/#watch) ทั้งสองคลิปมีคำบรรยายไทยและเสียงพากย์ Knox จาก Google AI Studio · Gemini TTS
 
-**[เปิดสตูดิโอ ↗](https://filmhaaf.vercel.app/)**　·　[เลือกโปรเจกต์](https://filmhaaf.vercel.app/#projects)　·　[เปิดสมุดทดลอง](https://filmhaaf.vercel.app/#lab)
+<p align="center">
+  <a href="https://filmhaaf.vercel.app/watch/FilmHaaf-Desktop.mp4"><img width="72%" src="https://filmhaaf.vercel.app/watch/desktop.webp" alt="เล่นคลิปแนวนอน ชม Filmเบาเครื่อง บนจอโน้ตบุ๊ก"></a>
+  <a href="https://filmhaaf.vercel.app/watch/FilmHaaf-Mobile.mp4"><img width="22.78%" src="https://filmhaaf.vercel.app/watch/mobile.webp" alt="เล่นคลิปแนวตั้ง ลองขยายภาพบนมือถือ"></a>
+</p>
+
+| เล่นคลิป | ลองตามในคลิป | เก็บไว้ดูภายหลัง |
+| --- | --- | --- |
+| [▶ จอกว้าง · 1:03](https://filmhaaf.vercel.app/watch/FilmHaaf-Desktop.mp4) | เลือกไฟล์ตามเบราว์เซอร์ เปิด Hunter Mode ดูคิวดาวน์โหลดและประวัติรุ่น | [MP4 แนวนอน](https://github.com/AlphaGFX701/FilmHub/raw/refs/heads/main/FilmHaaf-Desktop.mp4) |
+| [▶ มือถือ · 0:33](https://filmhaaf.vercel.app/watch/FilmHaaf-Mobile.mp4) | แตะขยายภาพ เปิด Quick Start แล้วกรองแอป Windows บนจอสัมผัสจำลอง | [MP4 แนวตั้ง](https://github.com/AlphaGFX701/FilmHub/raw/refs/heads/main/FilmHaaf-Mobile.mp4) |
 
 ## เลือกแอปที่อยากลอง
-
-[![ภาพรวม Filmเบาเครื่อง บน Windows จากโปรไฟล์ทดสอบ](https://filmhaaf.vercel.app/images/bao-120.webp)](https://filmhaaf.vercel.app/#project/filmbao)
-
-**[Filmเบาเครื่อง](https://filmhaaf.vercel.app/#project/filmbao)** ช่วยเช็กอัปเดต พักแอปที่เปิดพร้อม Windows และระบุเจ้าของหน้าต่างด้วย Hunter Mode
 
 | แอป | แพลตฟอร์ม | สถานะ | ดูหน้าจอจริง |
 | --- | --- | --- | --- |
@@ -23,19 +37,6 @@
 
 ตัวอย่าง Filmเบาเครื่อง และ Filmแจก ใช้ข้อมูลทดสอบ ส่วนความเร็วในภาพ Filmโหลด เป็นผลจากการดาวน์โหลดครั้งนั้น
 
-[ดูสถานะและประวัติรุ่น](https://filmhaaf.vercel.app/#updates) · ตรวจเมื่อ 27 ธันวาคม 2569
-
-## คลิปพาชมสตูดิโอรุ่น 4.0.2
-
-คลิปบันทึกก่อนเพิ่ม Filmเบาเครื่อง ในรุ่น 4.0.3 ใช้ตารางด้านบนเพื่อเลือกรุ่นติดตั้งปัจจุบัน
-
-| เลือกดู | ลองตามในคลิป | เก็บไว้ดูภายหลัง |
-| --- | --- | --- |
-| [▶ พาชมสตูดิโอ · 1:01](https://filmhaaf.vercel.app/watch/FilmHaaf-Desktop.mp4) | เปิดโน้ตบุ๊ก เปลี่ยนแสงในห้อง เลือกคู่มือติดตั้ง และเปิดแฟ้มเกม | [ดาวน์โหลด MP4 แนวนอน](https://github.com/AlphaGFX701/FilmHub/raw/refs/heads/main/FilmHaaf-Desktop.mp4) |
-| [▶ ทัวร์บนจอเล็ก · 0:32](https://filmhaaf.vercel.app/watch/FilmHaaf-Mobile.mp4) | แตะขยายภาพ ใช้โคมไฟสลับธีม และเข้าถึงโปรเจกต์บนจอสัมผัสจำลอง | [ดาวน์โหลด MP4 แนวตั้ง](https://github.com/AlphaGFX701/FilmHub/raw/refs/heads/main/FilmHaaf-Mobile.mp4) |
-
-ทั้งสองคลิปบันทึกจากเว็บจริง มีซับไทยและเสียงพากย์จาก Google AI Studio · Gemini TTS
+[ดูสถานะและประวัติรุ่น](https://filmhaaf.vercel.app/#updates)
 
 [เกี่ยวกับ Film](https://filmhaaf.vercel.app/#about)　·　[วิธีทำงาน](https://filmhaaf.vercel.app/#how)　·　[คำถามที่พบบ่อย](https://filmhaaf.vercel.app/#faq)
-
-
