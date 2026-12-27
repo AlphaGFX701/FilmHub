@@ -12,9 +12,9 @@
 
 ## Filmเบาเครื่อง · รุ่นทดลอง 2.0.0-beta.4
 
-[ลองแตะไอคอนบนหน้าเว็บ](https://filmhaaf.vercel.app/#filmbao) เพื่อดูว่ารูปมาจากตัวติดตั้ง แพ็กเกจ หรือแอปคู่กัน เปิดได้ทั้งคอมและมือถือ ส่วนตัวโปรแกรมใช้กับ Windows x64
+[เลือกแอปใน Sandbox](https://filmhaaf.vercel.app/#filmbao) ดูหน้าจอจริงของ Filmเบาเครื่อง ตั้งแต่ค้นหาชื่อและเช็กเวอร์ชันจนถึงทบทวนรายการก่อนอัปเดต เปิดตัวอย่างได้ทั้งคอมและมือถือ ส่วนโปรแกรมใช้กับ Windows x64
 
-[![ดูคลิปสั้น 32 วินาที](https://raw.githubusercontent.com/AlphaGFX701/FilmBao/main/media/FilmBao-Icons.png)](https://github.com/AlphaGFX701/FilmBao/releases/download/v2.0.0-beta.4/FilmBao-2.0.0-beta.4-Icons-TH.mp4)
+[![หน้าอัปเดตแอปใน Sandbox ของ Filmเบาเครื่อง](https://raw.githubusercontent.com/AlphaGFX701/FilmBao/main/media/FilmBao-Sandbox-updates.png)](https://filmhaaf.vercel.app/#filmbao)
 
 [ดูคลิปตัวอย่าง 32 วินาที](https://github.com/AlphaGFX701/FilmBao/releases/download/v2.0.0-beta.4/FilmBao-2.0.0-beta.4-Icons-TH.mp4) · [ดูไฟล์รุ่นทดลอง](https://github.com/AlphaGFX701/FilmBao/releases/tag/v2.0.0-beta.4) · [เลือกใช้รุ่นเสถียร 1.2.0](https://github.com/AlphaGFX701/FilmBao/releases/tag/v1.2.0)
 
@@ -34,9 +34,9 @@
 | [▶ จอกว้าง · 1:03](https://filmhaaf.vercel.app/watch/FilmHaaf-Desktop.mp4) | เลือกไฟล์ตามเบราว์เซอร์ เปิด Hunter Mode ดูคิวดาวน์โหลดและประวัติรุ่น | [MP4 แนวนอน](https://github.com/AlphaGFX701/FilmHub/raw/refs/heads/main/FilmHaaf-Desktop.mp4) |
 | [▶ มือถือ · 0:33](https://filmhaaf.vercel.app/watch/FilmHaaf-Mobile.mp4) | แตะขยายภาพ เปิด Quick Start แล้วกรองแอป Windows บนจอสัมผัสจำลอง | [MP4 แนวตั้ง](https://github.com/AlphaGFX701/FilmHub/raw/refs/heads/main/FilmHaaf-Mobile.mp4) |
 
-## เบื้องหลังสองแอปใน Filmฮ๊าฟ 4.0.6
+## เบื้องหลังสองแอปใน Filmฮ๊าฟ 4.0.7
 
-ใน [How I Work](https://filmhaaf.vercel.app/#how) ลองเลือก **Prototype** แล้วเปิดภาพเต็มของหน้ารับเกมใน **Filmแจก 1.2.5** จากนั้นสลับไป **Filmเบาเครื่อง 2.0.0-beta.4** เพื่อดูตัวอย่างที่มาของไอคอน ในขั้นเดียวกัน มีทั้งหมดหกขั้นให้เลือก ตั้งแต่ปัญหาแรกที่เจอจนถึงไฟล์ที่ปล่อยให้ดาวน์โหลด
+ใน [How I Work](https://filmhaaf.vercel.app/#how) ลองเลือก **Prototype** แล้วเปิดภาพเต็มของหน้ารับเกมใน **Filmแจก 1.2.5** จากนั้นสลับไป **Filmเบาเครื่อง 2.0.0-beta.4** เพื่อดูหน้าต่างยืนยันการอัปเดต OBS Studio ใน Sandbox มีทั้งหมดหกขั้นให้เลือก ตั้งแต่ปัญหาแรกที่เจอจนถึงไฟล์ที่ปล่อยให้ดาวน์โหลด
 
 ที่ [FilmLab](https://filmhaaf.vercel.app/#lab) ลองลากฝาจอไปถึง **112°** แล้วกดปุ่ม **90°** เพื่อคืนมุมตั้งตรง
 
@@ -51,7 +51,7 @@
 
 **ใช้ Firefox อยู่หรือเปล่า?** เลือก [Filmแจก 1.2.4 สำหรับ Firefox](https://github.com/AlphaGFX701/FilmJaek/releases/tag/v1.2.4) เพื่อติดตั้งแบบชั่วคราว เปิด Quick Start ใต้จอ Filmแจก เพื่อดูชื่อไฟล์และขั้นตอนของแต่ละเบราว์เซอร์
 
-ตัวอย่าง Filmเบาเครื่อง ใช้เฉพาะไอคอนและป้ายที่มา ภาพ Filmแจก ใช้ข้อมูลทดสอบ ส่วนความเร็วในภาพ Filmโหลด เป็นผลจากการดาวน์โหลดครั้งนั้น
+ภาพ Filmเบาเครื่อง มาจาก Sandbox ที่ใช้รายชื่อและหมายเลขรุ่นจำลอง ภาพ Filmแจก ใช้ข้อมูลทดสอบ ส่วนความเร็วในภาพ Filmโหลด เป็นผลจากการดาวน์โหลดครั้งนั้น
 
 [ดูสถานะและประวัติรุ่น](https://filmhaaf.vercel.app/#updates)
 
