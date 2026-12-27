@@ -24,6 +24,12 @@
 | [▶ จอกว้าง · 1:03](https://filmhaaf.vercel.app/watch/FilmHaaf-Desktop.mp4) | เลือกไฟล์ตามเบราว์เซอร์ เปิด Hunter Mode ดูคิวดาวน์โหลดและประวัติรุ่น | [MP4 แนวนอน](https://github.com/AlphaGFX701/FilmHub/raw/refs/heads/main/FilmHaaf-Desktop.mp4) |
 | [▶ มือถือ · 0:33](https://filmhaaf.vercel.app/watch/FilmHaaf-Mobile.mp4) | แตะขยายภาพ เปิด Quick Start แล้วกรองแอป Windows บนจอสัมผัสจำลอง | [MP4 แนวตั้ง](https://github.com/AlphaGFX701/FilmHub/raw/refs/heads/main/FilmHaaf-Mobile.mp4) |
 
+## เบื้องหลังสองแอปใน Filmฮ๊าฟ 4.0.5
+
+ใน [How I Work](https://filmhaaf.vercel.app/#how) ลองเลือก **Prototype** แล้วเปิดภาพเต็มของหน้ารับเกมใน **Filmแจก 1.2.5** จากนั้นสลับไป **Filmเบาเครื่อง 1.2.0** เพื่อดู Hunter Mode ในขั้นเดียวกัน มีทั้งหมดหกขั้นให้เลือก ตั้งแต่ปัญหาแรกที่เจอจนถึงไฟล์ที่ปล่อยให้ดาวน์โหลด
+
+ที่ [FilmLab](https://filmhaaf.vercel.app/#lab) ลองลากฝาจอไปถึง **112°** แล้วกดปุ่ม **90°** เพื่อคืนมุมตั้งตรง
+
 ## เลือกแอปที่อยากลอง
 
 | แอป | แพลตฟอร์ม | สถานะ | ดูหน้าจอจริง |
