@@ -10,6 +10,14 @@
   <a href="https://filmhaaf.vercel.app/#lab">เข้า FilmLab</a>
 </p>
 
+## Filmบิด · เดโม 1.0.0-demo.1
+
+[ลองเล่น Filmบิด](https://filmbid.vercel.app/) · [ดูรายละเอียดบน Filmฮ๊าฟ](https://filmhaaf.vercel.app/#project/film-bid) · [ขยายภาพล็อบบี้](https://filmhaaf.vercel.app/#preview/film-bid)
+
+เลือกเล่นเกมล้อเลียน 12 เกมในเบราว์เซอร์ เปิดกติกาก่อนเล่นแล้วดูผลสุทธิในประวัติ เครดิตสมมติเสกเพิ่มได้ฟรี ไม่มีการฝาก ถอน ซื้อขาย หรือแลกเป็นเงินจริง
+
+[![ล็อบบี้ Filmบิด ในโปรไฟล์ทดสอบ](https://filmhaaf.vercel.app/images/film-bid-lobby.png)](https://filmhaaf.vercel.app/#project/film-bid)
+
 ## Filmเบาเครื่อง · รุ่นทดลอง 2.0.0-beta.4
 
 [เลือกแอปใน Sandbox](https://filmhaaf.vercel.app/#filmbao) ดูหน้าจอจริงของ Filmเบาเครื่อง ตั้งแต่ค้นหาชื่อและเช็กเวอร์ชันจนถึงทบทวนรายการก่อนอัปเดต เปิดตัวอย่างได้ทั้งคอมและมือถือ ส่วนโปรแกรมใช้กับ Windows x64
@@ -48,6 +56,7 @@
 | [Filmแจก](https://filmhaaf.vercel.app/#project/filmjaek) | Chrome, Edge, Brave | [ดาวน์โหลด 1.2.5 · Chromium](https://github.com/AlphaGFX701/FilmJaek/releases/tag/v1.2.5) | [เกมที่กำลังแจก](https://filmhaaf.vercel.app/#preview/filmjaek) |
 | [Filmโหลด](https://filmhaaf.vercel.app/#project/filmload) | Windows x64 | เดโม 0.2.4 · กำลังพัฒนา | [คิวดาวน์โหลด](https://filmhaaf.vercel.app/#preview/filmload) |
 | [EduQuest](https://filmhaaf.vercel.app/#project/eduquest) | เว็บ | กำลังพัฒนา | [ฉากต่อสู้](https://filmhaaf.vercel.app/#preview/eduquest) |
+| [Filmบิด](https://filmhaaf.vercel.app/#project/film-bid) | เว็บและมือถือ | เดโม 1.0.0-demo.1 · เครดิตสมมติ | [ล็อบบี้](https://filmhaaf.vercel.app/#preview/film-bid) |
 
 **ใช้ Firefox อยู่หรือเปล่า?** เลือก [Filmแจก 1.2.4 สำหรับ Firefox](https://github.com/AlphaGFX701/FilmJaek/releases/tag/v1.2.4) เพื่อติดตั้งแบบชั่วคราว เปิด Quick Start ใต้จอ Filmแจก เพื่อดูชื่อไฟล์และขั้นตอนของแต่ละเบราว์เซอร์
 
