@@ -3,7 +3,7 @@
 <p align="center">รวมแอป เครื่องมือ และเกมที่ผมสร้างจากปัญหาที่เจอเอง</p>
 <p align="center"><a href="https://filmhaaf.vercel.app/"><strong>เปิดสตูดิโอ ↗</strong></a>　·　<a href="https://filmhaaf.vercel.app/#projects">เลือกโปรเจกต์</a>　·　<a href="https://filmhaaf.vercel.app/#watch">ดูคลิปพากย์ไทย</a>　·　<a href="https://filmhaaf.vercel.app/#lab">เข้า FilmLab</a></p>
 
-## เปิดโต๊ะทำงานของ Film · 5.0.1
+## เปิดโต๊ะทำงานของ Film · 5.0.2
 
 เลื่อนลงเพื่อเปิดจอโน้ตบุ๊ก หรือเลือกผลงานจากแถบด้านล่างจอได้ทันที ลองสลับบรรยากาศระหว่าง Winter, Daylight และ Midnight แล้วกด **Ctrl + K** เพื่อค้นหาแอปและคู่มือ แพตช์นี้ปรับการเลื่อนหน้าในฉากหิมะของ Winter
 
@@ -11,9 +11,9 @@
 
 [![ล็อบบี้ Filmบิด จากโปรไฟล์ทดสอบ](https://filmhaaf.vercel.app/images/film-bid-lobby.png)](https://filmhaaf.vercel.app/#project/film-bid)
 
-[**เล่นเดโมในเบราว์เซอร์**](https://filmbid.vercel.app/)　·　[คู่มือ 12 เกม](https://github.com/AlphaGFX701/FilmBid/blob/main/GAMES-TH.md)　·　[เดโมออฟไลน์ 1.0.0-demo.1](https://github.com/AlphaGFX701/FilmBid/releases/tag/v1.0.0-demo.1)
+[**เล่นเดโมในเบราว์เซอร์**](https://filmbid.vercel.app/)　·　[คู่มือ 16 เกม](https://github.com/AlphaGFX701/FilmBid/blob/main/GAMES-TH.md)　·　[เดโมออฟไลน์ 1.2.0-preview.1](https://github.com/AlphaGFX701/FilmBid/releases/tag/v1.2.0-preview.1)
 
-เลือกเกม อ่านกติกา แล้วดูผลแต่ละรอบในประวัติ เกมล้อเลียนชุดนี้ใช้เครดิตสมมติ เติมได้ฟรี ไม่มีการฝาก ถอน ซื้อขาย หรือแลกเงินจริง
+ลองบาคาร่า ป๊อกเด้ง ไฮโล และสล็อต 5 รีล พร้อมภาพสรุปผลและเสียงเอฟเฟกต์ที่ปรับระดับได้ เกมล้อเลียนชุดนี้ใช้เครดิตสมมติ เติมได้ฟรี ไม่มีการฝาก ถอน ซื้อขาย หรือแลกเงินจริง
 
 ### เลือกเครื่องมือให้ตรงงาน
 
