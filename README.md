@@ -12,7 +12,7 @@
 
 ## Filmบิด · เดโม 1.0.0-demo.1
 
-[ลองเล่น Filmบิด](https://filmbid.vercel.app/) · [ดูรายละเอียดบน Filmฮ๊าฟ](https://filmhaaf.vercel.app/#project/film-bid) · [ขยายภาพล็อบบี้](https://filmhaaf.vercel.app/#preview/film-bid)
+[ลองเล่น Filmบิด](https://filmbid.vercel.app/) · [ดูรายละเอียดบน Filmฮ๊าฟ](https://filmhaaf.vercel.app/#project/film-bid) · [ขยายภาพล็อบบี้](https://filmhaaf.vercel.app/#preview/film-bid) · [คู่มือ 12 เกม](https://github.com/AlphaGFX701/FilmBid/blob/main/GAMES-TH.md) · [รุ่นทดลองออฟไลน์และ SHA-256](https://github.com/AlphaGFX701/FilmBid/releases/tag/v1.0.0-demo.1)
 
 เลือกเล่นเกมล้อเลียน 12 เกมในเบราว์เซอร์ เปิดกติกาก่อนเล่นแล้วดูผลสุทธิในประวัติ เครดิตสมมติเสกเพิ่มได้ฟรี ไม่มีการฝาก ถอน ซื้อขาย หรือแลกเป็นเงินจริง
 
