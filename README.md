@@ -3,15 +3,17 @@
 <p align="center">รวมแอป เครื่องมือ และเกมที่ผมสร้างจากปัญหาที่เจอเอง</p>
 <p align="center"><a href="https://filmhaaf.vercel.app/"><strong>เปิดสตูดิโอ ↗</strong></a>　·　<a href="https://filmhaaf.vercel.app/#projects">เลือกโปรเจกต์</a>　·　<a href="https://filmhaaf.vercel.app/#watch">ดูคลิปพากย์ไทย</a>　·　<a href="https://filmhaaf.vercel.app/#lab">เข้า FilmLab</a></p>
 
-## Filmฮ๊าฟ 5.2.0 · ไทย / English
+## Filmฮ๊าฟ 5.2.1 · ไทย / English
 
 เลื่อนลงเพื่อเปิดจอโน้ตบุ๊ก หรือเลือกผลงานจากแถบด้านล่างจอได้ทันที ลองสลับบรรยากาศระหว่าง Winter, Daylight และ Midnight แล้วกด **Ctrl + K** เพื่อค้นหาแอปและคู่มือ กดรหัส TH หรือ EN เพื่อเลือกภาษา กดไอคอนเกล็ดหิมะเพื่อเลือกธีม ในคลิปพากย์ไทย กดรูปหนังสือเพื่อเลือกบท ดูบทพูด หรือเปิด “ลองทำตาม” เพื่อดูขั้นตอนของแต่ละคลิป
 
-Filmฮ๊าฟ brings together Film’s apps, tools and games. Open the language capsule marked **TH** or **EN** to change the studio language. Open the snowflake capsule to choose a theme. Select **Browse all 6 guides** in the screening room. Open the book icon for chapters, a timestamped transcript and steps to try in Thai or English. The nine earlier videos remain available.
+Filmฮ๊าฟ brings together Film’s apps, tools and games. Open the language capsule marked **TH** or **EN** to change the studio language. Open the snowflake capsule to choose a theme. In [Studio Tour](https://filmhaaf.vercel.app/#watch), choose any of the six guides, then press play on its cover. The default 2:04 tour shows the desktop site at version 5.1.2 on all screens. Open the book icon for chapters, a timestamped transcript and steps to try in Thai or English. Open **Earlier videos** for the two 5.0.0 tours and seven app videos.
 
 ### คู่มือเสียงไทย 6 ตอน · Zie · elevenlabs.io
 
-เลือกตอนจากตาราง หรือเปิด [ห้องฉาย](https://filmhaaf.vercel.app/#watch) แล้วกด **ดูคู่มือทั้ง 6 ตอน** กดรูปหนังสือในเครื่องเล่นเพื่ออ่านบทพูดและข้ามไปยังขั้นตอนที่ต้องการ
+เปิด [พาชม Filmฮ๊าฟ](https://filmhaaf.vercel.app/#watch) เพื่อดูตอนแรก 2:04 หรือเลือกตอนอื่นแล้วกดเล่นบนภาพปก ทั้งคอมและมือถือใช้วิดีโอเดียวกันที่ถ่ายจากเว็บเดสก์ท็อปรุ่น 5.1.2 กดรูปหนังสือเพื่ออ่านบทพูดหรือข้ามไปยังขั้นตอนที่ต้องการ
+
+ถ้าทำตามตอนพาชมช่วง 1:10 ให้เปิด **คลิปรุ่นก่อน → Filmแจก → ติดตั้งแบบย่อ** คลิปพาชม Desktop 0:45 และ Mobile 0:33 ของเว็บรุ่น 5.0.0 ก็อยู่ในหมวดนี้
 
 | คู่มือ | รุ่นในภาพ | เวลา | บทพูดและคำบรรยาย |
 | --- | --- | ---: | --- |
@@ -28,11 +30,11 @@ Filmบิด ใช้เครดิตจำลองที่แลกเง
 
 ### Filmบิด Royale · เดโมสำหรับผู้ใหญ่
 
-[![ล็อบบี้ Filmบิด จากโปรไฟล์ทดสอบ](https://filmhaaf.vercel.app/images/film-bid-lobby.png)](https://filmhaaf.vercel.app/#project/film-bid)
+[![ฉากต้อนรับ Aoi ใน Filmบิด จากโปรไฟล์ทดสอบ](https://filmhaaf.vercel.app/images/film-bid-aoi.jpg)](https://filmhaaf.vercel.app/#project/film-bid)
 
-[**เล่นเดโมในเบราว์เซอร์**](https://filmbid.vercel.app/)　·　[คู่มือ 16 เกม](https://github.com/AlphaGFX701/FilmBid/blob/v2.0.0-preview.3/GAMES-TH.md)　·　[เดโมออฟไลน์ 2.0.0-preview.3](https://github.com/AlphaGFX701/FilmBid/releases/tag/v2.0.0-preview.3)
+[**เล่นเดโมในเบราว์เซอร์**](https://filmbid.vercel.app/)　·　[คู่มือ 16 เกม](https://github.com/AlphaGFX701/FilmBid/blob/v2.0.0-preview.4/GAMES-TH.md)　·　[เดโมออฟไลน์ 2.0.0-preview.4](https://github.com/AlphaGFX701/FilmBid/releases/tag/v2.0.0-preview.4)
 
-ลองโหมดฝึกฟรี สำรวจพิพิธภัณฑ์ 5 ห้อง หรือไขปริศนาใน Puzzle Lab เสียง Aoi จาก elevenlabs.io ในตัวเกมปิดไว้เมื่อเริ่มต้น เกมล้อเลียนชุดนี้ใช้เครดิตสมมติ เติมได้ฟรี ไม่มีการฝาก ถอน ซื้อขาย หรือแลกเงินจริง
+ลองโหมดฝึกฟรี สำรวจพิพิธภัณฑ์ 5 ห้อง หรือไขปริศนาใน Puzzle Lab รุ่นทดลองนี้มีฉากต้อนรับพร้อมเสียง Aoi จาก elevenlabs.io เปิดไว้สำหรับผู้เล่นใหม่ แตะ “เข้าคลับ” หากยังไม่ได้ยิน กดข้ามหรือปิดเสียงได้ คู่มือ 1:46 ถ่ายจากรุ่น preview.3 ที่เริ่มแบบปิดเสียง เกมล้อเลียนชุดนี้ใช้เครดิตสมมติ เติมได้ฟรี ไม่มีการฝาก ถอน ซื้อขาย หรือแลกเงินจริง
 
 ### เลือกเครื่องมือให้ตรงงาน
 
@@ -45,12 +47,12 @@ Filmบิด ใช้เครดิตจำลองที่แลกเง
 
 > **Filmเบาเครื่อง** ทั้งสองรุ่นยังไม่มีลายเซ็นดิจิทัล โปรดตรวจ SHA-256 ให้ตรงกับชื่อไฟล์และรุ่นก่อนเปิด หากอยากทดลองกับข้อมูลจำลอง ให้แตก ZIP รุ่นทดลองทั้งโฟลเดอร์แล้วเปิด **Sandbox.exe**
 
-### พาชม Filmฮ๊าฟพร้อมเสียงไทย
+### คลังคลิปรุ่นก่อน · 5.0.1 และ 5.0.0
 
-คลิปด้านล่างพาดู Winter รุ่น 5.0.1 ทั้งสองจอ เลือกดูคลิปพาชมฉบับเต็มได้จาก [ห้องฉายบนเว็บ](https://filmhaaf.vercel.app/#watch) มีซับไทยและอังกฤษ พร้อมคลิปแนะนำแอป เลือกเปิดไฟล์โดยตรงได้ด้านล่าง
+แถวแรกเป็นตัวอย่าง Winter รุ่น 5.0.1 แถวถัดไปเป็นคลิปพาชมรุ่น 5.0.0 หากต้องการคู่มือ 2:04 พร้อมบทพูดและซับ ให้เปิด [พาชม Filmฮ๊าฟ](https://filmhaaf.vercel.app/#watch) แล้วกดเล่นบนภาพ
 
 | [Winter บนเดสก์ท็อป · 25 วินาที](./FilmHaaf-Desktop.mp4) | [Winter บนมือถือจำลอง · 17 วินาที](./FilmHaaf-Mobile.mp4) |
 | :---: | :---: |
-| [พาชมเต็มฉบับเดสก์ท็อป · 45 วินาที](https://filmhaaf.vercel.app/watch/FilmHaaf-Desktop.mp4) | [พาชมเต็มฉบับมือถือ · 33 วินาที](https://filmhaaf.vercel.app/watch/FilmHaaf-Mobile.mp4) |
+| [พาชม 5.0.0 บนเดสก์ท็อป · 45 วินาที](https://filmhaaf.vercel.app/watch/FilmHaaf-Desktop.mp4) | [พาชม 5.0.0 บนมือถือ · 33 วินาที](https://filmhaaf.vercel.app/watch/FilmHaaf-Mobile.mp4) |
 
 [รู้จัก Film](https://filmhaaf.vercel.app/#about)　·　[ดูวิธีทำงาน](https://filmhaaf.vercel.app/#how)　·　[บันทึกรุ่น](https://filmhaaf.vercel.app/#updates)　·　[คำถามที่พบบ่อย](https://filmhaaf.vercel.app/#faq)
