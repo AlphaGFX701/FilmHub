@@ -3,9 +3,11 @@
 <p align="center">รวมแอป เครื่องมือ และเกมที่ผมสร้างจากปัญหาที่เจอเอง</p>
 <p align="center"><a href="https://filmhaaf.vercel.app/"><strong>เปิดสตูดิโอ ↗</strong></a>　·　<a href="https://filmhaaf.vercel.app/#projects">เลือกโปรเจกต์</a>　·　<a href="https://filmhaaf.vercel.app/#watch">ดูคลิปพากย์ไทย</a>　·　<a href="https://filmhaaf.vercel.app/#lab">เข้า FilmLab</a></p>
 
-## เปิดโต๊ะทำงานของ Film · 5.0.2
+## Filmฮ๊าฟ 5.1.0 · ไทย / English
 
-เลื่อนลงเพื่อเปิดจอโน้ตบุ๊ก หรือเลือกผลงานจากแถบด้านล่างจอได้ทันที ลองสลับบรรยากาศระหว่าง Winter, Daylight และ Midnight แล้วกด **Ctrl + K** เพื่อค้นหาแอปและคู่มือ แพตช์นี้ปรับการเลื่อนหน้าในฉากหิมะของ Winter
+เลื่อนลงเพื่อเปิดจอโน้ตบุ๊ก หรือเลือกผลงานจากแถบด้านล่างจอได้ทันที ลองสลับบรรยากาศระหว่าง Winter, Daylight และ Midnight แล้วกด **Ctrl + K** เพื่อค้นหาแอปและคู่มือ สลับภาษา TH / EN ได้จากแถบนำทางโดยอยู่หน้าเดิม
+
+Filmฮ๊าฟ brings together Film’s apps, tools and games. Use **TH / EN** in the navigation to switch the entire studio, including project guides and the release catalog.
 
 ### ลองเล่น Filmบิด บนเว็บ
 
@@ -28,7 +30,7 @@
 
 ### พาชม Filmฮ๊าฟพร้อมเสียงไทย
 
-คลิปใหม่ด้านล่างพาดู Winter รุ่น 5.0.1 ทั้งสองจอ เลือกดูคลิปพาชมฉบับเต็มได้จาก [ห้องฉายบนเว็บ](https://filmhaaf.vercel.app/#watch) พร้อมซับไทยและคลิปแนะนำแอป เลือกเปิดไฟล์โดยตรงได้ด้านล่าง
+คลิปด้านล่างพาดู Winter รุ่น 5.0.1 ทั้งสองจอ เลือกดูคลิปพาชมฉบับเต็มได้จาก [ห้องฉายบนเว็บ](https://filmhaaf.vercel.app/#watch) มีซับไทยและอังกฤษ พร้อมคลิปแนะนำแอป เลือกเปิดไฟล์โดยตรงได้ด้านล่าง
 
 | [Winter บนเดสก์ท็อป · 25 วินาที](./FilmHaaf-Desktop.mp4) | [Winter บนมือถือจำลอง · 17 วินาที](./FilmHaaf-Mobile.mp4) |
 | :---: | :---: |
