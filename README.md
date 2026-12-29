@@ -3,11 +3,11 @@
 <p align="center">รวมแอป เครื่องมือ และเกมที่ผมสร้างจากปัญหาที่เจอเอง</p>
 <p align="center"><a href="https://filmhaaf.vercel.app/"><strong>เปิดสตูดิโอ ↗</strong></a>　·　<a href="https://filmhaaf.vercel.app/#projects">เลือกโปรเจกต์</a>　·　<a href="https://filmhaaf.vercel.app/#watch">ดูคลิปพากย์ไทย</a>　·　<a href="https://filmhaaf.vercel.app/#lab">เข้า FilmLab</a></p>
 
-## Filmฮ๊าฟ 5.1.0 · ไทย / English
+## Filmฮ๊าฟ 5.1.1 · ไทย / English
 
-เลื่อนลงเพื่อเปิดจอโน้ตบุ๊ก หรือเลือกผลงานจากแถบด้านล่างจอได้ทันที ลองสลับบรรยากาศระหว่าง Winter, Daylight และ Midnight แล้วกด **Ctrl + K** เพื่อค้นหาแอปและคู่มือ สลับภาษา TH / EN ได้จากแถบนำทางโดยอยู่หน้าเดิม
+เลื่อนลงเพื่อเปิดจอโน้ตบุ๊ก หรือเลือกผลงานจากแถบด้านล่างจอได้ทันที ลองสลับบรรยากาศระหว่าง Winter, Daylight และ Midnight แล้วกด **Ctrl + K** เพื่อค้นหาแอปและคู่มือ กดรหัส TH หรือ EN เพื่อเลือกภาษา กดไอคอนเกล็ดหิมะเพื่อเลือกธีม คลิปพากย์ไทยเดิมมีบทพูดแบบกดไปตามเวลาได้
 
-Filmฮ๊าฟ brings together Film’s apps, tools and games. Use **TH / EN** in the navigation to switch the entire studio, including project guides and the release catalog.
+Filmฮ๊าฟ brings together Film’s apps, tools and games. Open the language capsule marked **TH** or **EN** to change the studio language. Open the snowflake capsule to choose a theme. Thai videos include Thai and English timestamped transcripts.
 
 ### ลองเล่น Filmบิด บนเว็บ
 
