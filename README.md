@@ -19,7 +19,7 @@
 
 | อยากทำอะไร | ลองใช้งาน | รุ่นและคู่มือ |
 | --- | --- | --- |
-| ตามเกมแจกฟรีก่อนหมดเวลา | [Filmแจก](https://filmhaaf.vercel.app/#project/filmjaek) | [Chrome, Edge, Brave 1.2.5](https://github.com/AlphaGFX701/FilmJaek/releases/tag/v1.2.5) · [Firefox 1.2.4 แบบชั่วคราว](https://github.com/AlphaGFX701/FilmJaek/releases/tag/v1.2.4) · [วิธีติดตั้ง](https://github.com/AlphaGFX701/FilmJaek#install) |
+| ตามเกมฟรี หยุดเตือนเมื่อร้านยืนยันว่ารับแล้ว | [Filmแจก](https://filmhaaf.vercel.app/#project/filmjaek) | [Chrome, Edge, Brave 1.2.6](https://github.com/AlphaGFX701/FilmJaek/releases/tag/v1.2.6) · [Firefox 1.2.6 แบบชั่วคราว](https://github.com/AlphaGFX701/FilmJaek/releases/tag/v1.2.6) · [วิธีติดตั้ง](https://github.com/AlphaGFX701/FilmJaek#install) |
 | ตรวจรายการแอปก่อนอัปเดต | [Filmเบาเครื่อง · ทดลอง Sandbox](https://filmhaaf.vercel.app/#filmbao) | Windows x64 · [เสถียร 1.2.0](https://github.com/AlphaGFX701/FilmBao/releases/tag/v1.2.0) · [ทดลอง 2.0.0-beta.4](https://github.com/AlphaGFX701/FilmBao/releases/tag/v2.0.0-beta.4) |
 | จัดคิวดาวน์โหลดบน Windows | [Filmโหลด](https://filmhaaf.vercel.app/#project/filmload) | เดโม 0.2.4 กำลังพัฒนา |
 | ลองเรียนภาษา C ผ่านเกม | [EduQuest](https://filmhaaf.vercel.app/#project/eduquest) | [ชมเดโม World Atlas](https://github.com/AlphaGFX701/AlphaGFX701/releases/tag/eduquest-world-atlas) |
