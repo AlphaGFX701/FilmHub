@@ -3,7 +3,9 @@
 <p align="center">รวมแอป เครื่องมือ และเกมที่ผมสร้างจากปัญหาที่เจอเอง</p>
 <p align="center"><a href="https://filmhaaf.vercel.app/"><strong>เปิดสตูดิโอ ↗</strong></a>　·　<a href="https://filmhaaf.vercel.app/#projects">เลือกโปรเจกต์</a>　·　<a href="https://filmhaaf.vercel.app/#watch">ดูคลิปพากย์ไทย</a>　·　<a href="https://filmhaaf.vercel.app/#lab">เข้า FilmLab</a></p>
 
-## Filmฮ๊าฟ 5.2.3 · ไทย / English
+## Filmฮ๊าฟ 5.2.4 · ไทย / English
+
+[Filmดาวน์ทูเอิร์ธ · 1.0.0-preview.1](https://filmhaaf.vercel.app/#project/solarfilm) · [English solar atlas](https://filmhaaf.vercel.app/solar/) · [Guide and clips](https://github.com/AlphaGFX701/SolarFilm) · 465 moon models and six lessons.
 
 เลื่อนลงเพื่อเปิดจอโน้ตบุ๊ก หรือเลือกผลงานจากแถบด้านล่างจอได้ทันที ลองสลับบรรยากาศระหว่าง Winter, Daylight และ Midnight แล้วกด **Ctrl + K** เพื่อค้นหาแอปและคู่มือ กดรหัส TH หรือ EN เพื่อเลือกภาษา กดไอคอนเกล็ดหิมะเพื่อเลือกธีม ในคลิปพากย์ไทย กดรูปหนังสือเพื่อเลือกบท ดูบทพูด หรือเปิด “ลองทำตาม” เพื่อดูขั้นตอนของแต่ละคลิป
 
@@ -56,3 +58,4 @@ Filmบิด ใช้เครดิตจำลองที่แลกเง
 | [พาชม 5.0.0 บนเดสก์ท็อป · 45 วินาที](https://filmhaaf.vercel.app/watch/FilmHaaf-Desktop.mp4) | [พาชม 5.0.0 บนมือถือ · 33 วินาที](https://filmhaaf.vercel.app/watch/FilmHaaf-Mobile.mp4) |
 
 [รู้จัก Film](https://filmhaaf.vercel.app/#about)　·　[ดูวิธีทำงาน](https://filmhaaf.vercel.app/#how)　·　[บันทึกรุ่น](https://filmhaaf.vercel.app/#updates)　·　[คำถามที่พบบ่อย](https://filmhaaf.vercel.app/#faq)
+
