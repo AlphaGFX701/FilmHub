@@ -1,0 +1,93 @@
+WEBVTT
+
+00:00:00.000 --> 00:00:05.000
+When does this giveaway end?
+Look under the game’s title.
+
+00:00:05.000 --> 00:00:10.000
+Can’t claim it yet?
+Save it to your watchlist.
+
+00:00:10.000 --> 00:00:15.000
+Find Assets on Filmแจก’s GitHub release.
+Chrome, Edge and Brave use chromium.zip.
+
+00:00:15.000 --> 00:00:20.000
+Load firefox.zip via about:debugging.
+Repeat each time Firefox restarts.
+
+00:00:20.000 --> 00:00:24.000
+Check the file against SHA256.txt.
+Skip the source.zip file.
+
+00:00:24.000 --> 00:00:29.000
+Get FilmJaek-1.2.6-chromium.zip.
+Check its SHA-256, then unzip it.
+
+00:00:29.000 --> 00:00:36.000
+Go to chrome://extensions and turn on
+Developer mode in the top right.
+
+00:00:36.000 --> 00:00:43.000
+Click Load unpacked. Pick the extracted
+folder with manifest.json, even if nested.
+
+00:00:43.000 --> 00:00:49.000
+This test profile already has Filmแจก.
+Check that its switch is on.
+
+00:00:49.000 --> 00:00:54.500
+Open Filmแจก from the Extensions menu,
+then click the Live Radar row.
+
+00:00:54.500 --> 00:00:59.000
+Epic’s main giveaway feed is up to date.
+Check the time of its last update.
+
+00:00:59.000 --> 00:01:04.000
+Only this row shows a 403 error.
+Check again after the next scan.
+
+00:01:04.000 --> 00:01:08.500
+Collapse Live Radar to see the deadline.
+Times are shown in Thai local time.
+
+00:01:08.500 --> 00:01:12.500
+Click ติดตาม to follow the game.
+You still need to claim it separately.
+
+00:01:12.500 --> 00:01:17.000
+Open the ติดตาม tab at the top.
+Is the game you picked on the list?
+
+00:01:17.000 --> 00:01:21.500
+Open the calendar to compare
+the giveaway’s start and end times.
+
+00:01:21.500 --> 00:01:25.500
+Click the bell. Look for alerts
+just for games you follow.
+
+00:01:25.500 --> 00:01:29.500
+Here the reminder is set for 15 minutes
+before the giveaway ends.
+
+00:01:29.500 --> 00:01:33.500
+To use it, save, allow notifications
+and keep your browser open.
+
+00:01:33.500 --> 00:01:38.000
+This time, close without saving.
+Go back to the ติดตาม tab.
+
+00:01:38.000 --> 00:01:41.500
+It’s still on your list.
+That doesn’t mean you own it.
+
+00:01:41.500 --> 00:01:45.000
+Check the price and deadline
+on the store page before claiming.
+
+00:01:45.000 --> 00:01:50.000
+For help, open Releases on Filmแจก’s
+GitHub page and find your version.

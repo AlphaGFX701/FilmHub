@@ -1,0 +1,109 @@
+WEBVTT
+
+00:00:00.000 --> 00:00:04.500
+Open Filmเบาเครื่อง on Filmฮ๊าฟ.
+Click Blender below the preview.
+
+00:00:04.500 --> 00:00:08.500
+The search shows only Blender.
+Now open Review queue at the top.
+
+00:00:08.500 --> 00:00:13.000
+Where did two more apps come from?
+Let’s find out with Sandbox test data.
+
+00:00:13.000 --> 00:00:17.500
+The blue button is for stable 1.2.0.
+We’ll use the Windows x64 beta.
+
+00:00:17.500 --> 00:00:21.000
+Click Try beta. Check for version
+2.0.0-beta.4.
+
+00:00:21.000 --> 00:00:26.000
+Scroll to Assets on GitHub.
+Pick the file ending in Windows-x64.zip.
+
+00:00:26.000 --> 00:00:31.000
+This build’s EXE is unsigned.
+Check the ZIP against its SHA-256 list.
+
+00:00:31.000 --> 00:00:36.000
+If it matches, quit the old version.
+Extract everything into one new folder.
+
+00:00:36.000 --> 00:00:40.500
+Open Sandbox.exe and select อัปเดตแอป.
+Check for the test tube badge at the top.
+
+00:00:40.500 --> 00:00:45.000
+No Sandbox label? Stop and close it.
+Check which file you opened.
+
+00:00:45.000 --> 00:00:50.000
+We’ve queued three apps in Sandbox.
+Check the count next to อัปเดตที่พบ.
+
+00:00:50.000 --> 00:00:55.000
+Open รออัปเดต and find the search box.
+Enter an app name or ID.
+
+00:00:55.000 --> 00:00:59.500
+Type Blender. Only one row appears
+in the results.
+
+00:00:59.500 --> 00:01:04.000
+Check the ID under the app name.
+Here it’s BlenderFoundation.Blender.
+
+00:01:04.000 --> 00:01:09.000
+On the left, 4.4.2 is installed.
+On the right, 4.5.0 is available.
+
+00:01:09.000 --> 00:01:14.000
+Keep the Blender search active.
+Click อัปเดตทั้งหมด to review all updates.
+
+00:01:14.000 --> 00:01:18.500
+The review shows all three apps.
+Search only filters the previous view.
+
+00:01:18.500 --> 00:01:23.500
+OBS Studio and PowerToys are queued too.
+Click ยกเลิก to cancel the group update.
+
+00:01:23.500 --> 00:01:29.000
+Clear the search box.
+Now type PowerToys.
+
+00:01:29.000 --> 00:01:34.000
+Click อัปเดต on the PowerToys row.
+Check which app appears in the review.
+
+00:01:34.000 --> 00:01:39.000
+Now there’s just one. Check the upgrade
+from version 0.91.1 to 0.92.0.
+
+00:01:39.000 --> 00:01:44.000
+We’re only checking the queue. Cancel,
+then clear the search to see all three.
+
+00:01:44.000 --> 00:01:48.000
+All three updates are still pending.
+We didn’t install or update anything.
+
+00:01:48.000 --> 00:01:53.500
+Back on Filmฮ๊าฟ, select Review queue,
+then tap the PowerToys icon.
+
+00:01:53.500 --> 00:01:58.000
+The preview shows one app.
+Tap the same icon again.
+
+00:01:58.000 --> 00:02:02.000
+All three entries are back.
+This preview uses sample data.
+
+00:02:02.000 --> 00:02:07.000
+To revisit the Sandbox instructions,
+select Try beta below the preview.

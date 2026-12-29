@@ -3,11 +3,28 @@
 <p align="center">รวมแอป เครื่องมือ และเกมที่ผมสร้างจากปัญหาที่เจอเอง</p>
 <p align="center"><a href="https://filmhaaf.vercel.app/"><strong>เปิดสตูดิโอ ↗</strong></a>　·　<a href="https://filmhaaf.vercel.app/#projects">เลือกโปรเจกต์</a>　·　<a href="https://filmhaaf.vercel.app/#watch">ดูคลิปพากย์ไทย</a>　·　<a href="https://filmhaaf.vercel.app/#lab">เข้า FilmLab</a></p>
 
-## Filmฮ๊าฟ 5.1.2 · ไทย / English
+## Filmฮ๊าฟ 5.2.0 · ไทย / English
 
-เลื่อนลงเพื่อเปิดจอโน้ตบุ๊ก หรือเลือกผลงานจากแถบด้านล่างจอได้ทันที ลองสลับบรรยากาศระหว่าง Winter, Daylight และ Midnight แล้วกด **Ctrl + K** เพื่อค้นหาแอปและคู่มือ กดรหัส TH หรือ EN เพื่อเลือกภาษา กดไอคอนเกล็ดหิมะเพื่อเลือกธีม ในคลิปพากย์ไทย กดรูปหนังสือเพื่อเลือกบท ดูบทพูด หรือเปิด “ลองทำตาม” สำหรับ 3 ขั้นตอนของแต่ละคลิป
+เลื่อนลงเพื่อเปิดจอโน้ตบุ๊ก หรือเลือกผลงานจากแถบด้านล่างจอได้ทันที ลองสลับบรรยากาศระหว่าง Winter, Daylight และ Midnight แล้วกด **Ctrl + K** เพื่อค้นหาแอปและคู่มือ กดรหัส TH หรือ EN เพื่อเลือกภาษา กดไอคอนเกล็ดหิมะเพื่อเลือกธีม ในคลิปพากย์ไทย กดรูปหนังสือเพื่อเลือกบท ดูบทพูด หรือเปิด “ลองทำตาม” เพื่อดูขั้นตอนของแต่ละคลิป
 
-Filmฮ๊าฟ brings together Film’s apps, tools and games. Open the language capsule marked **TH** or **EN** to change the studio language. Open the snowflake capsule to choose a theme. Open the book icon in any of the nine Thai videos for chapters, a timestamped transcript and three steps to try in Thai or English.
+Filmฮ๊าฟ brings together Film’s apps, tools and games. Open the language capsule marked **TH** or **EN** to change the studio language. Open the snowflake capsule to choose a theme. Select **Browse all 6 guides** in the screening room. Open the book icon for chapters, a timestamped transcript and steps to try in Thai or English. The nine earlier videos remain available.
+
+### คู่มือเสียงไทย 6 ตอน · Zie · elevenlabs.io
+
+เลือกตอนจากตาราง หรือเปิด [ห้องฉาย](https://filmhaaf.vercel.app/#watch) แล้วกด **ดูคู่มือทั้ง 6 ตอน** กดรูปหนังสือในเครื่องเล่นเพื่ออ่านบทพูดและข้ามไปยังขั้นตอนที่ต้องการ
+
+| คู่มือ | รุ่นในภาพ | เวลา | บทพูดและคำบรรยาย |
+| --- | --- | ---: | --- |
+| [Filmแจก · ติดตั้งส่วนขยายและติดตามเกมแจกฟรี · elevenlabs.io](./lessons/jaek-elevenlabs.io.mp4) | 1.2.6 | 1:50 | [ไทย](./lessons/jaek-elevenlabs.io.vtt) · [EN](./lessons/jaek-elevenlabs.io.en.vtt) |
+| [Filmเบาเครื่อง · เช็กคิวอัปเดตด้วยข้อมูลจำลองใน Sandbox · elevenlabs.io](./lessons/bao-elevenlabs.io.mp4) | 2.0.0-beta.4 | 2:07 | [ไทย](./lessons/bao-elevenlabs.io.vtt) · [EN](./lessons/bao-elevenlabs.io.en.vtt) |
+| [Filmบิด · ลองฝึกฟรีสำหรับผู้ใหญ่ด้วยเครดิตสมมติ · elevenlabs.io](./lessons/bid-elevenlabs.io.mp4) | 2.0.0-preview.3 | 1:46 | [ไทย](./lessons/bid-elevenlabs.io.vtt) · [EN](./lessons/bid-elevenlabs.io.en.vtt) |
+| [Filmโหลด · อ่านสถานะจากภาพทดสอบคิวดาวน์โหลด · elevenlabs.io](./lessons/load-elevenlabs.io.mp4) | 0.2.4 | 1:44 | [ไทย](./lessons/load-elevenlabs.io.vtt) · [EN](./lessons/load-elevenlabs.io.en.vtt) |
+| [EduQuest · ดูท่าศัตรูและทบทวนภาษา C หลังจบเวฟ · elevenlabs.io](./lessons/edu-elevenlabs.io.mp4) | Combat First | 1:44 | [ไทย](./lessons/edu-elevenlabs.io.vtt) · [EN](./lessons/edu-elevenlabs.io.en.vtt) |
+| [Filmฮ๊าฟ · เลือกไฟล์ติดตั้งและย้อนดูบทสอน · elevenlabs.io](./lessons/hub-elevenlabs.io.mp4) | 5.1.2 | 2:04 | [ไทย](./lessons/hub-elevenlabs.io.vtt) · [EN](./lessons/hub-elevenlabs.io.en.vtt) |
+
+เสียงไทยโดย Zie จาก [elevenlabs.io](https://elevenlabs.io/) สำหรับโปรเจกต์งานอดิเรกนี้ ใช้เพื่อการเรียนรู้แบบไม่แสวงหารายได้ ภาพมีคำแนะนำภาษาไทยอยู่แล้ว สามารถเปิดซับอังกฤษในเครื่องเล่นได้ รุ่นที่บันทึกภาพอาจต่างจากรุ่นที่เปิดให้ดาวน์โหลดในปัจจุบัน
+
+Filmบิด ใช้เครดิตจำลองที่แลกเงินหรือของรางวัลไม่ได้ ส่วน Filmโหลด และ EduQuest ใช้ภาพทดสอบอธิบายขั้นตอนการใช้งาน
 
 ### Filmบิด Royale · เดโมสำหรับผู้ใหญ่
 
