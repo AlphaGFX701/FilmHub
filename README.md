@@ -3,7 +3,7 @@
 <p align="center">รวมแอป เครื่องมือ และเกมที่ผมสร้างจากปัญหาที่เจอเอง</p>
 <p align="center"><a href="https://filmhaaf.vercel.app/"><strong>เปิดสตูดิโอ ↗</strong></a>　·　<a href="https://filmhaaf.vercel.app/#projects">เลือกโปรเจกต์</a>　·　<a href="https://filmhaaf.vercel.app/#watch">ดูคลิปพากย์ไทย</a>　·　<a href="https://filmhaaf.vercel.app/#lab">เข้า FilmLab</a></p>
 
-## Filmฮ๊าฟ 5.2.1 · ไทย / English
+## Filmฮ๊าฟ 5.2.2 · ไทย / English
 
 เลื่อนลงเพื่อเปิดจอโน้ตบุ๊ก หรือเลือกผลงานจากแถบด้านล่างจอได้ทันที ลองสลับบรรยากาศระหว่าง Winter, Daylight และ Midnight แล้วกด **Ctrl + K** เพื่อค้นหาแอปและคู่มือ กดรหัส TH หรือ EN เพื่อเลือกภาษา กดไอคอนเกล็ดหิมะเพื่อเลือกธีม ในคลิปพากย์ไทย กดรูปหนังสือเพื่อเลือกบท ดูบทพูด หรือเปิด “ลองทำตาม” เพื่อดูขั้นตอนของแต่ละคลิป
 
@@ -19,7 +19,7 @@ Filmฮ๊าฟ brings together Film’s apps, tools and games. Open the langua
 | --- | --- | ---: | --- |
 | [Filmแจก · ติดตั้งส่วนขยายและติดตามเกมแจกฟรี · elevenlabs.io](./lessons/jaek-elevenlabs.io.mp4) | 1.2.6 | 1:50 | [ไทย](./lessons/jaek-elevenlabs.io.vtt) · [EN](./lessons/jaek-elevenlabs.io.en.vtt) |
 | [Filmเบาเครื่อง · เช็กคิวอัปเดตด้วยข้อมูลจำลองใน Sandbox · elevenlabs.io](./lessons/bao-elevenlabs.io.mp4) | 2.0.0-beta.4 | 2:07 | [ไทย](./lessons/bao-elevenlabs.io.vtt) · [EN](./lessons/bao-elevenlabs.io.en.vtt) |
-| [Filmบิด · ลองฝึกฟรีสำหรับผู้ใหญ่ด้วยเครดิตสมมติ · elevenlabs.io](./lessons/bid-elevenlabs.io.mp4) | 2.0.0-preview.3 | 1:46 | [ไทย](./lessons/bid-elevenlabs.io.vtt) · [EN](./lessons/bid-elevenlabs.io.en.vtt) |
+| [Filmบิด · พบ Aoi แล้วลองฝึกฟรีสำหรับผู้ใหญ่ · elevenlabs.io](./lessons/bid-elevenlabs.io.mp4) | 2.0.0-preview.4 | 1:52 | [ไทย](./lessons/bid-elevenlabs.io.vtt) · [EN](./lessons/bid-elevenlabs.io.en.vtt) |
 | [Filmโหลด · อ่านสถานะจากภาพทดสอบคิวดาวน์โหลด · elevenlabs.io](./lessons/load-elevenlabs.io.mp4) | 0.2.4 | 1:44 | [ไทย](./lessons/load-elevenlabs.io.vtt) · [EN](./lessons/load-elevenlabs.io.en.vtt) |
 | [EduQuest · ดูท่าศัตรูและทบทวนภาษา C หลังจบเวฟ · elevenlabs.io](./lessons/edu-elevenlabs.io.mp4) | Combat First | 1:44 | [ไทย](./lessons/edu-elevenlabs.io.vtt) · [EN](./lessons/edu-elevenlabs.io.en.vtt) |
 | [Filmฮ๊าฟ · เลือกไฟล์ติดตั้งและย้อนดูบทสอน · elevenlabs.io](./lessons/hub-elevenlabs.io.mp4) | 5.1.2 | 2:04 | [ไทย](./lessons/hub-elevenlabs.io.vtt) · [EN](./lessons/hub-elevenlabs.io.en.vtt) |
@@ -34,7 +34,7 @@ Filmบิด ใช้เครดิตจำลองที่แลกเง
 
 [**เล่นเดโมในเบราว์เซอร์**](https://filmbid.vercel.app/)　·　[คู่มือ 16 เกม](https://github.com/AlphaGFX701/FilmBid/blob/v2.0.0-preview.4/GAMES-TH.md)　·　[เดโมออฟไลน์ 2.0.0-preview.4](https://github.com/AlphaGFX701/FilmBid/releases/tag/v2.0.0-preview.4)
 
-ลองโหมดฝึกฟรี สำรวจพิพิธภัณฑ์ 5 ห้อง หรือไขปริศนาใน Puzzle Lab รุ่นทดลองนี้มีฉากต้อนรับพร้อมเสียง Aoi จาก elevenlabs.io เปิดไว้สำหรับผู้เล่นใหม่ แตะ “เข้าคลับ” หากยังไม่ได้ยิน กดข้ามหรือปิดเสียงได้ คู่มือ 1:46 ถ่ายจากรุ่น preview.3 ที่เริ่มแบบปิดเสียง เกมล้อเลียนชุดนี้ใช้เครดิตสมมติ เติมได้ฟรี ไม่มีการฝาก ถอน ซื้อขาย หรือแลกเงินจริง
+ลองโหมดฝึกฟรี สำรวจพิพิธภัณฑ์ 5 ห้อง หรือไขปริศนาใน Puzzle Lab รุ่นทดลองนี้มีฉากต้อนรับพร้อมเสียง Aoi จาก elevenlabs.io เปิดไว้สำหรับผู้เล่นใหม่ แตะ “เข้าคลับ” หากยังไม่ได้ยิน กดข้ามหรือปิดเสียงได้ [คู่มือ 1:52 · elevenlabs.io](./lessons/bid-elevenlabs.io.mp4) พาดูฉากต้อนรับ การปรับเสียง ทดลองฝึกฟรี และฟังคำแนะนำในพิพิธภัณฑ์ เกมล้อเลียนชุดนี้ใช้เครดิตสมมติ เติมได้ฟรี ไม่มีการฝาก ถอน ซื้อขาย หรือแลกเงินจริง
 
 ### เลือกเครื่องมือให้ตรงงาน
 
