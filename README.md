@@ -3,7 +3,9 @@
 <p align="center">รวมแอป เครื่องมือ และเกมที่ผมสร้างจากปัญหาที่เจอเอง</p>
 <p align="center"><a href="https://filmhaaf.vercel.app/"><strong>เปิดสตูดิโอ ↗</strong></a>　·　<a href="https://filmhaaf.vercel.app/#projects">เลือกโปรเจกต์</a>　·　<a href="https://filmhaaf.vercel.app/#watch">ดูคลิปพากย์ไทย</a>　·　<a href="https://filmhaaf.vercel.app/#lab">เข้า FilmLab</a></p>
 
-## Filmฮ๊าฟ 5.2.5 · ไทย / English
+## Filmฮ๊าฟ 5.2.6 · ไทย / English
+
+แถบเลือกผลงานใต้โต๊ะแยกเป็นแถวของตัวเอง คำอธิบายไม่ถูกบีบ และปุ่มดาวน์โหลดปรับตามพื้นที่หน้าจอ
 
 🎮 [Multiple Game Windows 0.1.1](https://filmhaaf.vercel.app/#project/gamewindows) · [ดาวน์โหลด Windows x64](https://github.com/AlphaGFX701/Multiple-Game-Windows/releases/tag/v0.1.1) · ยืนยันก่อนปิดเมื่อกำลังใช้งาน และปรับตัวเลขให้ตรงกับผลค้นหาในหน้า Projects
 
